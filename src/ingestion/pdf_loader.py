@@ -1,5 +1,5 @@
 
-import fitz
+import pymupdf
 
 from src.processing.document import Document
 
@@ -13,7 +13,7 @@ def load_pdf(
     authors=None
 ):
 
-    pdf = fitz.open(file_path)
+    pdf = pymupdf.open(file_path)
 
     pages = []
 
