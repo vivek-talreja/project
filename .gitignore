@@ -9,3 +9,8 @@ artifacts/models/*
 artifacts/indexes/*
 
 .DS_Store
+
+!data/raw/corpus_manifest.json
+.env.*
+*.pyc
+*.numbers

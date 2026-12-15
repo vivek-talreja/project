@@ -89,6 +89,7 @@ def load_collection(manifest_path):
         )
 
         # Merge metadata
+        selected_doc.source_url = entry.get("url") or json_metadata.get("url") or selected_doc.source_url
         selected_doc.title = json_metadata.get("title", title)
         selected_doc.year = json_metadata.get("year", year)
         selected_doc.authors = json_metadata.get("authors", authors)
@@ -101,7 +102,8 @@ def load_collection(manifest_path):
             "venue": json_metadata.get("venue", ""),
             "keywords": json_metadata.get("keywords", []),
             "representations": representations,
-            "representation_count": len(representations)
+            "representation_count": len(representations),
+            "license_url": entry.get("license_url", "")
         })
 
         documents[doc_id] = selected_doc

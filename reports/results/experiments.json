@@ -1,0 +1,119 @@
+{
+  "hardware": "macOS-27.0-arm64-arm-64bit",
+  "processor": "arm64",
+  "results": [
+    {
+      "experiment": "chunk_size",
+      "recall": 0.99,
+      "mrr": 0.98,
+      "mean_ms": 50.61535592059954,
+      "median_ms": 50.20833350499743,
+      "words": 100,
+      "chunks": 947,
+      "index_ms": 32177.47758400219,
+      "embedding_bytes": 1454592
+    },
+    {
+      "experiment": "chunk_size",
+      "recall": 1.0,
+      "mrr": 0.98,
+      "mean_ms": 48.87902579997899,
+      "median_ms": 48.8568539985863,
+      "words": 150,
+      "chunks": 632,
+      "index_ms": 22285.535916998924,
+      "embedding_bytes": 970752
+    },
+    {
+      "experiment": "retrieval_depth",
+      "recall": 0.97,
+      "mrr": 0.98,
+      "mean_ms": 50.215374199760845,
+      "median_ms": 49.47791649829014,
+      "k": 3
+    },
+    {
+      "experiment": "retrieval_depth",
+      "recall": 1.0,
+      "mrr": 0.98,
+      "mean_ms": 48.316981719835894,
+      "median_ms": 48.1337919991347,
+      "k": 5
+    },
+    {
+      "experiment": "retrieval_depth",
+      "recall": 1.0,
+      "mrr": 0.98,
+      "mean_ms": 48.36651405959856,
+      "median_ms": 48.528645500482526,
+      "k": 10
+    },
+    {
+      "experiment": "chunk_size",
+      "recall": 1.0,
+      "mrr": 0.97,
+      "mean_ms": 46.12022993940627,
+      "median_ms": 46.03679199863109,
+      "words": 300,
+      "chunks": 328,
+      "index_ms": 11045.624083002622,
+      "embedding_bytes": 503808
+    },
+    {
+      "experiment": "exact_cosine",
+      "recall": 0.99,
+      "mrr": 0.9466666666666667,
+      "mean_ms": 10.406191639922326,
+      "median_ms": 10.437250002723886,
+      "embedding_bytes": 970752
+    },
+    {
+      "experiment": "approximate_projection",
+      "recall": 0.91,
+      "mrr": 0.8866666666666667,
+      "mean_ms": 10.214348339795833,
+      "median_ms": 10.275291999278124,
+      "candidate_count": 50,
+      "projection_dimensions": 32,
+      "extra_index_bytes": 130048
+    },
+    {
+      "experiment": "embedding_context",
+      "recall": 1.0,
+      "mrr": 0.99,
+      "mean_ms": 50.48136829951545,
+      "median_ms": 50.02662550032255,
+      "max_tokens": 128,
+      "index_ms": 8880.00195800123
+    },
+    {
+      "experiment": "embedding_context",
+      "recall": 1.0,
+      "mrr": 0.98,
+      "mean_ms": 51.92034008025075,
+      "median_ms": 51.84345849920646,
+      "max_tokens": 256,
+      "index_ms": 22094.55583300587
+    },
+    {
+      "experiment": "embedding_model",
+      "recall": 1.0,
+      "mrr": 0.98,
+      "mean_ms": 49.10189661983168,
+      "median_ms": 48.199500000919215,
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "parameters": 22713216,
+      "index_ms": 22323.0512500013
+    },
+    {
+      "experiment": "embedding_model",
+      "recall": 0.99,
+      "mrr": 0.98,
+      "mean_ms": 46.254335840494605,
+      "median_ms": 46.114020497043384,
+      "model": "sentence-transformers/paraphrase-MiniLM-L3-v2",
+      "parameters": 17389824,
+      "index_ms": 4802.311084000394
+    }
+  ]
+}

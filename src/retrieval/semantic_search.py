@@ -1,4 +1,5 @@
 
+import numpy as np
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 
@@ -35,6 +36,13 @@ class SemanticSearch:
         )
 
         print("Embeddings generated:", self.embeddings.shape)
+
+    def add(self, documents):
+        if not documents:
+            return
+        new_embeddings = self.model.encode([d["text"] for d in documents], convert_to_numpy=True)
+        self.embeddings = np.concatenate([self.embeddings, new_embeddings], axis=0)
+        self.documents = self.documents + list(documents)
 
     def search(self, query, top_k=5):
 

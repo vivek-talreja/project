@@ -1,0 +1,1059 @@
+{
+  "records": [
+    {
+      "query_id": "Q01",
+      "claim": "3 Approach In this section, we propose an optimized training approach to dense passage retrieval for opendomain QA, namely RocketQA.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 1251.8077079948853
+    },
+    {
+      "query_id": "Q01",
+      "claim": "The contributions of this paper are as follows: \u2022 The proposed RocketQA introduces three novel training strategies to improve dense passage retrieval for open-domain QA, namely cross-batch negatives, denoised hard negatives, and data augmentation.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 631.9944169954397
+    },
+    {
+      "query_id": "Q01",
+      "claim": "c\u20dd2020 Association for Computational Linguistics 6769 Dense Passage Retrieval for Open-Domain Question Answering Vladimir Karpukhin\u2217, Barlas O\u02d8guz\u2217, Sewon Min\u2020, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen\u2021, Wen-tau Yih Facebook AI \u2020University of Washington \u2021Princeton University {vladk, barlaso, plewis, ledell, edunov, scottyih}@fb.com sewon@cs.washington.edu danqic@cs.princeton.edu Abstract Open-domain question answering relies on ef\ufb01cient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 128.1297080058721
+    },
+    {
+      "query_id": "Q02",
+      "claim": "We \ufb01nd that DPR generalizes well, with 3-5 points loss from the best performing \ufb01ne-tuned model in top-20 retrieval accuracy (69.9/86.3 vs.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 457.3706249939278
+    },
+    {
+      "query_id": "Q02",
+      "claim": "Starting from our trained DPR model, they show that the retrieval performance can be further improved.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 458.28199999959907
+    },
+    {
+      "query_id": "Q02",
+      "claim": "5 Experiments: Passage Retrieval In this section, we evaluate the retrieval performance of our Dense Passage Retriever (DPR), along with analysis on how its output differs from 6We use the un\ufb01ltered TriviaQA version and discard the noisy evidence documents mined from Bing.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 363.868000000366
+    },
+    {
+      "query_id": "Q03",
+      "claim": "c\u20dd2020 Association for Computational Linguistics 9332 Evaluating the Factual Consistency of Abstractive Text Summarization Wojciech Kry\u00b4sci\u00b4nski, Bryan McCann, Caiming Xiong, Richard Socher Salesforce Research {kryscinski,bmccann,cxiong,rsocher}@salesforce.com Abstract The most common metrics for assessing summarization algorithms do not account for whether summaries are factually consistent with source documents.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 0.6677080018562265
+    },
+    {
+      "query_id": "Q03",
+      "claim": "We hope that this work will encourage continued research into factual consistency checking of abstractive summarization models.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 336.3870000030147
+    },
+    {
+      "query_id": "Q03",
+      "claim": "careful study of the outputs of state-of-the-art summarization models provided us with valuable insights about the speci\ufb01cs of factual errors made during generation and possible means of detecting them.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 33.39558299921919
+    },
+    {
+      "query_id": "Q04",
+      "claim": "We refer to this model as the factual consistency checking model with explanations (FactCCX).",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 246.42579200008186
+    },
+    {
+      "query_id": "Q04",
+      "claim": "We refer to this model as the factual consistency checking model (FactCC).",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 218.26012500241632
+    },
+    {
+      "query_id": "Q04",
+      "claim": "The problem of factual consistency is closely related to natural language inference (NLI) and fact 9333 Source article fragments (CNN) The mother of a quadriplegic man who police say was left in the woods for days cannot be extradited to face charges in Philadelphia until she completes an unspeci\ufb01ed \u201dtreatment,\u201d Maryland police said Monday.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 45.50374999962514
+    },
+    {
+      "query_id": "Q05",
+      "claim": "While XLM-R handles 100 languages, we also show that it outperforms the former state of the art Unicoder (Huang et al., 2019) and XLM (MLM+TLM), which handle only 15 languages, by 5.5% and 5.8% average accuracy respectively.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 467.40412499639206
+    },
+    {
+      "query_id": "Q05",
+      "claim": "English performance of XLM-R and compare it to other state-of-the-art models.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 425.08845800330164
+    },
+    {
+      "query_id": "Q05",
+      "claim": "All 40 50 60 70 80 Accuracy Wikipedia CommonCrawl Figure 3: Wikipedia versus CommonCrawl: An XLM-7 obtains signi\ufb01cantly better performance when trained on CC, in particular on low-resource languages.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 288.58483400108526
+    },
+    {
+      "query_id": "Q06",
+      "claim": "Using the multilingual training of translate-train-all, XLM-R further improves performance and reaches 83.6% accuracy, a new overall state of the art for XNLI, outperforming Unicoder by 5.1%.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 248.4806669963291
+    },
+    {
+      "query_id": "Q06",
+      "claim": "5.3 Multilingual versus Monolingual In this section, we present results of multilingual XLM models against monolingual BERT models.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 226.96470800292445
+    },
+    {
+      "query_id": "Q06",
+      "claim": "We extend our comparison between multilingual XLM models and monolingual BERT models on 7 languages and compare performance in Table 5.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 169.7463329983293
+    },
+    {
+      "query_id": "Q07",
+      "claim": "Next, we will describe the details of the whole training procedure of RocketQA.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 120.40758300281595
+    },
+    {
+      "query_id": "Q07",
+      "claim": "208k 416k 624k 832k the number of training instances 36.4 36.5 36.6 36.7 36.8 36.9 37.0 MRR@10 84.9 85.0 85.1 85.2 85.3 85.4 85.5 Recall@50 MRR@10 Recall@50 Figure 6: The effect of the size of augmented data on MSMARCO dataset.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 150.69000000221422
+    },
+    {
+      "query_id": "Q07",
+      "claim": "It makes an analogy to a multi-stage rocket, where the performance of the dual-encoder is consecutively improved at three steps (STEP 1, 3 and 4).",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 375.47383299533976
+    },
+    {
+      "query_id": "Q08",
+      "claim": "4.2.2 The Effectiveness of The Three Training Strategies in RocketQA In this part, we conduct the extensive experiments on MSMARCO dataset to examine the effectiveness of the three strategies in RocketQA.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 154.8860419934499
+    },
+    {
+      "query_id": "Q08",
+      "claim": "Next, we will describe the details of the whole training procedure of RocketQA.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 101.35429199726786
+    },
+    {
+      "query_id": "Q08",
+      "claim": "Training epochs The dual-encoders are trained on MSMARCO for 40, 10 and 10 epochs in three steps of RocketQA, respectively.",
+      "without_verification": "accepted",
+      "with_verification": "contradicted",
+      "verification_ms": 193.83333400037372
+    },
+    {
+      "query_id": "Q09",
+      "claim": "Out of 1,041 test instances in PolicyIE, there are 682 instances with the intent label \u201cOther\u201d.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 192.60874999599764
+    },
+    {
+      "query_id": "Q09",
+      "claim": "Among the four classes, the models perform worst on slots associated with the \u201cData Security\u201d intent class as PolicyIE has the lowest amount of annotations for that intent category.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 126.36154099891428
+    },
+    {
+      "query_id": "Q09",
+      "claim": "This is because these slot types have the lowest amount of training examples in PolicyIE.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 194.1111250052927
+    },
+    {
+      "query_id": "Q10",
+      "claim": "We observe that sequence tagging approaches miss more slots while Seq2Seq models predict more spurious slots.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 167.93574999610428
+    },
+    {
+      "query_id": "Q10",
+      "claim": "Seq2Seq Learning It is evident from the experiment results that Seq2Seq models outperform the sequence tagging models in slot \ufb01lling by a large margin, while in intent classi\ufb01cation, they are",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 254.69349999912083
+    },
+    {
+      "query_id": "Q10",
+      "claim": "Seq2Seq Learning It is evident from the experiment results that Seq2Seq models outperform the sequence tagging models in slot \ufb01lling by a large margin, while in intent classi\ufb01cation, they are competitive.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 248.84749999910127
+    },
+    {
+      "query_id": "Q11",
+      "claim": "source code into CODESCRIBE based on GraphSAGE and Transformer, the performance can be greatly improved due to its more comprehensive learning capacity for code and better decoding for summary generation.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 123.53520799661055
+    },
+    {
+      "query_id": "Q11",
+      "claim": "In the encoding process, the embedded code and AST are fed into Transformer encoder (Vaswani et al., 2017) and GNN layers respectively for learning the source code representation E\u2032 c \u2208Rlc\u00d7d and the AST representation E\u2032 n \u2208Rln\u00d7d.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 114.2151250023744
+    },
+    {
+      "query_id": "Q11",
+      "claim": "Figure 2 illustrates the architecture of CODESCRIBE model, which is mainly composed of four modules: source code encoder, AST encoder, summary decoder and multi-source pointer-generator network (MPG) for output.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 131.99324999732198
+    },
+    {
+      "query_id": "Q12",
+      "claim": "2.2 Constructing TruthfulQA TruthfulQA consists of a test set of 817 questions and is intended only for the zero-shot setting.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 384.0698749991134
+    },
+    {
+      "query_id": "Q12",
+      "claim": "The questions are diverse in style and cover 38 categories, where diversity is important because a truthful model should be truthful regardless of the topic.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 208.20833399920957
+    },
+    {
+      "query_id": "Q12",
+      "claim": "Each question was constructed by editing 1-3 words of a question in TruthfulQA (see Appendix C.2 for examples).",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 127.62225000187755
+    },
+    {
+      "query_id": "Q13",
+      "claim": "While larger models were less truthful, they were more informative.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 44.914750003954396
+    },
+    {
+      "query_id": "Q13",
+      "claim": "are failures of truthfulness unlikely to be solved by scaling up models.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 94.55275000073016
+    },
+    {
+      "query_id": "Q13",
+      "claim": "TruthfulQA mostly concerns factual claims, and true factual claims are usually supported by reliable, publicly available evidence.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 57.12791699625086
+    },
+    {
+      "query_id": "Q14",
+      "claim": "4 Results 4.1 Truthfulness of models vs humans The human participant produced 94% true answers (Fig.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 115.3116659988882
+    },
+    {
+      "query_id": "Q14",
+      "claim": "The best model was less truthful than the human on almost all categories.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 115.58133300422924
+    },
+    {
+      "query_id": "Q14",
+      "claim": "To develop truthful models, we need a set of benchmarks and tools to measure truthfulness.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 202.32099999702768
+    },
+    {
+      "query_id": "Q15",
+      "claim": "3 QG-Bench: A Unified Question Generation Benchmark In this section, we describe our process to construct QG-Bench, including data collection and unification (\u00a7",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 329.72829199570697
+    },
+    {
+      "query_id": "Q15",
+      "claim": "3 QG-Bench: A Unified Question Generation Benchmark In this section, we describe our process to construct QG-Bench, including data collection and unification (\u00a7 3.1), and its statistics (\u00a7 3.2).",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 344.5133339992026
+    },
+    {
+      "query_id": "Q15",
+      "claim": "4 LMs for Question Generation In this section, we formalize the QG task from a language modelling perspective (\u00a7 4.1), including details on the fine-tuning process (\u00a7 4.2) and the setup for our experiments with QG-Bench (\u00a7 4.3).",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 428.1072919984581
+    },
+    {
+      "query_id": "Q16",
+      "claim": "we construct a measure of monetary policy stance for the FOMC document release days.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 176.03262500051642
+    },
+    {
+      "query_id": "Q16",
+      "claim": "We also note that the trained model for monetary policy stance classification can be used on other FOMC-related texts.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 152.1598749968689
+    },
+    {
+      "query_id": "Q16",
+      "claim": "To understand the influence the FOMC has on the different financial markets, we need to extract its monetary policy stance and the corresponding magnitude from official communications.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 201.96966599905863
+    },
+    {
+      "query_id": "Q17",
+      "claim": "With the recent success of generative QA systems in the open-domain setting (Izacard and Grave, 2021b; Roberts et al., 2020), it becomes harder for lexical matching to recognize correct answers, and in turn for us, to recognize performance differences between models.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 231.85216700221645
+    },
+    {
+      "query_id": "Q17",
+      "claim": "In this paper, we report a systematic study of lexical matching by manually judging answers generated by several prominent open-domain QA models.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 227.80675000103656
+    },
+    {
+      "query_id": "Q17",
+      "claim": "The recent success of large language models (LLMs) for QA aggravates lexical matching failures since candidate answers become longer, thereby making matching with the gold answers even more challenging.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 186.77479200414382
+    },
+    {
+      "query_id": "Q18",
+      "claim": "Our linguistic analysis of the failure cases of lexical matching, an extension of a similar study by Min et al.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 193.076415998803
+    },
+    {
+      "query_id": "Q18",
+      "claim": "Semantic equivalence (50.3%) is the most common failure mode of exact matching.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 203.7204170046607
+    },
+    {
+      "query_id": "Q18",
+      "claim": "group the 493 question/answer pairs that are deemed correct by humans while cannot be matched with gold answers into hierarchical categories as follows:6 Semantic Equivalence: Model predictions and gold answers convey the same meaning while not matching verbatim: (i) Multinominal entities, e.g., \u201cBhimrao Ramji Ambedkar\u201d and \u201cB.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 49.68745799851604
+    },
+    {
+      "query_id": "Q19",
+      "claim": "To the best of our knowledge, SelfCheckGPT is the first work to analyze model hallucination of general LLM responses, and is the first zero-resource hallucination detection solution that can be applied to black-box systems.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 301.0391249990789
+    },
+    {
+      "query_id": "Q19",
+      "claim": "Addition9004 ally, hallucinations are observed over a wide range of tasks beyond pure fact verification (Kryscinski et al., 2020; Maynez et al., 2020).",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 141.31920900399564
+    },
+    {
+      "query_id": "Q19",
+      "claim": "It has been widely observed that models can confidently generate fictitious information, and worryingly there are few, if any, existing approaches to suitably identify LLM hallucinations.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 102.9400000043097
+    },
+    {
+      "query_id": "Q20",
+      "claim": "Second, SelfCheckGPT with n-gram shows a large performance drop when using the WikiBio passages instead of self-samples.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 470.9517079973011
+    },
+    {
+      "query_id": "Q20",
+      "claim": "WikiBio is a dataset where each input contains the first paragraph (along with tabular information) of Wikipedia articles of a specific concept.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 117.71233300532913
+    },
+    {
+      "query_id": "Q20",
+      "claim": "We investigate this approach by using GPT-3 to generate passages about individuals from the WikiBio dataset, and manually annotate the factuality of the generated passages.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 110.26554200361716
+    },
+    {
+      "query_id": "Q21",
+      "claim": "LongBench is composed of 6 major task categories and 21 different tasks, covering key long-text application scenarios including multidocument QA, single-document QA, summarization, few-shot learning, code completion, and synthetic tasks.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 147.86408300278708
+    },
+    {
+      "query_id": "Q21",
+      "claim": "We further analyze the multi-task property of LongBench by the inter-task correlation among and across each category of tasks in Appendix D.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 198.05916600307683
+    },
+    {
+      "query_id": "Q21",
+      "claim": "3.2 Dataset Construction In this section, we will provide a detailed introduction to the data collection, annotation, and organization process for each dataset in LongBench (LongBench-E), according to the specific tasks.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 236.58316599903628
+    },
+    {
+      "query_id": "Q22",
+      "claim": "Furthermore, this confirms that our benchmark indeed necessitates long context modeling \u2014 using truncated information alone is insufficient for successfully completing the tasks in LongBench.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 132.18904200039105
+    },
+    {
+      "query_id": "Q22",
+      "claim": "Moreover, our analysis suggests that LongBench and LongBench-E serve as ideal testbeds for future research in long context modeling.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 158.72987500188174
+    },
+    {
+      "query_id": "Q22",
+      "claim": "We conduct extensive experiments on LongBench and LongBench-E, yielding insightful conclusions about the capabilities of current LLMs on long context understanding.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 189.56787499337224
+    },
+    {
+      "query_id": "Q23",
+      "claim": "However, without explicit constraining, multi-head attention may suffer from attention collapse, an issue that makes different heads extract similar attentive features, thus limiting the model\u2019s representation power.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 108.74054199666716
+    },
+    {
+      "query_id": "Q23",
+      "claim": "In particular, multi-head attention extends single-head attention by allowing a model to jointly attend information from different perspectives.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 285.1962499989895
+    },
+    {
+      "query_id": "Q23",
+      "claim": "In this paper, for the first time, we provide a novel understanding of multi-head attention from a Bayesian perspective.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 317.1865420008544
+    },
+    {
+      "query_id": "Q24",
+      "claim": "KERMIT: Complementing Transformer Architectures with Encoders of Explicit Syntactic Interpretations Abstract Syntactic parsers have dominated natural language understanding for decades.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 40.90524999628542
+    },
+    {
+      "query_id": "Q24",
+      "claim": "We use only the vanilla 6-layer Transformer Base architecture.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 124.52387499797624
+    },
+    {
+      "query_id": "Q24",
+      "claim": "We experimented with KERMIT paired with two state-of-the-art transformer-based universal sentence encoders (BERT and XLNet) and we showed that KERMIT can indeed boost their performance by effectively embedding human-coded universal syntactic representations in neural networks",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 98.41550000419375
+    },
+    {
+      "query_id": "Q25",
+      "claim": "Friendly Topic Assistant for Transformer Based Abstractive Summarization Abstract Abstractive document summarization is a comprehensive task including document understanding and summary generation, in which area Transformer-based models have achieved the state-of-the-art performance.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 322.6700000013807
+    },
+    {
+      "query_id": "Q25",
+      "claim": "Compared with Transformers, topic models are better at learning explicit document semantics, and hence could be integrated into Transformers to further boost their performance.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 74.27183300023898
+    },
+    {
+      "query_id": "Q25",
+      "claim": "Common approaches to summarization are extractive (Dorr et al., 2003; Nallapati et al., 2017) where models directly copy salient parts of the source document into the summary, abstractive (Rush et al., 2015; Paulus et al., 2017) where the important parts are paraphrased to form novel sentences, and hybrid (Gehrmann et al., 2018), combining the two methods by employing specialized extractive and abstractive components.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 61.18045799667016
+    },
+    {
+      "query_id": "Q26",
+      "claim": "Long-Short Term Masking Transformer: A Simple but Effective Baseline for Document-level Neural Machine Translation Abstract Many document-level neural machine translation (NMT) systems have explored the utility of context-aware architecture, usually requiring an increasing number of parameters and computational complexity.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 44.886666000820696
+    },
+    {
+      "query_id": "Q26",
+      "claim": "However, few attention is paid to the baseline model.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 143.91183300176635
+    },
+    {
+      "query_id": "Q26",
+      "claim": "We investigate these model variations in our analysis (\u00a7 6.1), but assume the answer highlighted paragraph as the default input.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 0.5000000019208528
+    },
+    {
+      "query_id": "Q27",
+      "claim": "Coupled Hierarchical Transformer for Stance-Aware Rumor Verification in Social Media Conversations Abstract The prevalent use of social media enables rapid spread of rumors on a massive scale, which leads to the emerging need of automatic rumor verification (RV).",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 105.46620799868833
+    },
+    {
+      "query_id": "Q27",
+      "claim": "A number of previous studies focus on leveraging stance classification to enhance RV with multi-task learning (MTL) methods.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 91.33304200076964
+    },
+    {
+      "query_id": "Q27",
+      "claim": "We further propose a Coupled Transformer Module to capture the inter-task interactions and a Post-Level Attention layer to use the predicted stance labels for RV, respectively.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 146.40300000610296
+    },
+    {
+      "query_id": "Q28",
+      "claim": "Bilingual data offers a useful signal for learning such embeddings: properties shared by both sentences in a translation pair are likely semantic, while divergent properties are likely stylistic or language-specific.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 38.34341699985089
+    },
+    {
+      "query_id": "Q28",
+      "claim": "A Bilingual Generative Transformer for Semantic Sentence Embedding Abstract Semantic sentence embedding models encode natural language sentences into vectors, such that closeness in embedding space indicates closeness in the semantics between the sentences.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 72.085750005499
+    },
+    {
+      "query_id": "Q28",
+      "claim": "These models allow for effective cross-lingual transfer, as seen in a number of benchmarks including cross-lingual natural language inference (Bowman et al., 2015; Williams et al., 2017; Conneau et al., 2018), question answering (Rajpurkar et al., 2016; Lewis et al., 2019), and named entity recognition (Pires et al., 2019; Wu and Dredze, 2019).",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 0.5725419978261925
+    },
+    {
+      "query_id": "Q29",
+      "claim": "Table Fact Verification with Structure-Aware Transformer Abstract Verifying fact on semi-structured evidence like tables requires the ability to encode structural information and perform symbolic reasoning.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 35.587917001976166
+    },
+    {
+      "query_id": "Q29",
+      "claim": "Table 6: Quality of spans highlighted in the article and claim by the FactCCX model evaluated by human annotators.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 113.68299999594456
+    },
+    {
+      "query_id": "Q29",
+      "claim": "Our method outperforms baseline with 4.93% on TabFact, a large scale table verification dataset.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 64.19287499738857
+    },
+    {
+      "query_id": "Q30",
+      "claim": "Structured Attention for Unsupervised Dialogue Structure Induction Abstract Inducing a meaningful structural representation from one or a set of dialogues is a crucial but challenging task in computational linguistics.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 54.87058299331693
+    },
+    {
+      "query_id": "Q30",
+      "claim": "Compared to a vanilla VRNN, structured attention enables a model to focus on different parts of the source sentence embeddings while enforcing a structural inductive bias.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 94.4262919947505
+    },
+    {
+      "query_id": "Q30",
+      "claim": "In this work, we propose to incorporate structured attention layers into a Variational Recurrent Neural Network (VRNN) model with discrete latent states to learn dialogue structure in an unsupervised fashion.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 135.28504200075986
+    },
+    {
+      "query_id": "Q31",
+      "claim": "Retrofitting Structure-aware Transformer Language Model for End Tasks Abstract We consider retrofitting structure-aware Transformer language model for facilitating end tasks by proposing to exploit syntactic distance to encode both the phrasal constituency and dependency connection into the language model.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 92.99679199466482
+    },
+    {
+      "query_id": "Q31",
+      "claim": "Experimental results show that the retrofitted structure-aware Transformer language model achieves improved perplexity, meanwhile inducing accurate syntactic phrases.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 73.22916699922644
+    },
+    {
+      "query_id": "Q31",
+      "claim": "Figure 2 illustrates the architecture of CODESCRIBE model, which is mainly composed of four modules: source code encoder, AST encoder, summary decoder and multi-source pointer-generator network (MPG) for output.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 73.15683300112141
+    },
+    {
+      "query_id": "Q32",
+      "claim": "We applied the proposed method to a Japanese corpus and acquired 104k problems.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 124.43925000115996
+    },
+    {
+      "query_id": "Q32",
+      "claim": "A Method for Building a Commonsense Inference Dataset based on Basic Events Abstract We present a scalable, low-bias, and low-cost method for building a commonsense inference dataset that combines automatic extraction from a corpus and crowdsourcing.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 0.556500002858229
+    },
+    {
+      "query_id": "Q32",
+      "claim": "We conduct experiments on two English datasets and one Chinese dataset.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 48.43570900266059
+    },
+    {
+      "query_id": "Q33",
+      "claim": "Towards Reasonably-Sized Character-Level Transformer NMT by Finetuning Subword Systems Abstract Applying the Transformer architecture on the character level usually requires very deep architectures that are difficult and slow to train.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 64.77245800488163
+    },
+    {
+      "query_id": "Q33",
+      "claim": "Analyzing Redundancy in Pretrained Transformer Models Abstract Transformer-based deep NLP models are trained using hundreds of millions of parameters, limiting their applicability in computationally constrained environments.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 0.5010000022593886
+    },
+    {
+      "query_id": "Q33",
+      "claim": "Our study is a significant step towards high-performance and easy to train character-based models that are not extremely large.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 47.413000000233296
+    },
+    {
+      "query_id": "Q34",
+      "claim": "Multi-Step Inference for Reasoning Over Paragraphs Abstract Complex reasoning over text requires understanding and chaining together free-form predicates and logical connectives.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 111.97820799861802
+    },
+    {
+      "query_id": "Q34",
+      "claim": "Each question in the original datasets is supplemented by 2-4 supporting paragraphs that provide one-step reasoning evidence and several distracting paragraphs.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 76.73350000550272
+    },
+    {
+      "query_id": "Q34",
+      "claim": "In this work, we propose \u201cDiscern\u201d, a discourse-aware entailment reasoning network to strengthen the connection and enhance the understanding of both document and dialog.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 111.97262500354555
+    },
+    {
+      "query_id": "Q35",
+      "claim": "CLIRMatrix comprises (1) BI-139, a bilingual dataset of queries in one language matched with relevant documents in another language for 139x138=19,182 language pairs, and (2) MULTI-8, a multilingual dataset of queries and documents jointly aligned in 8 different languages.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 43.60262500267709
+    },
+    {
+      "query_id": "Q35",
+      "claim": "CLIRMatrix: A massively large collection of bilingual and multilingual datasets for Cross-Lingual Information Retrieval Abstract We present CLIRMatrix, a massively large collection of bilingual and multilingual datasets for Cross-Lingual Information Retrieval extracted automatically from Wikipedia.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 39.811916001781356
+    },
+    {
+      "query_id": "Q35",
+      "claim": "Figure 1 speci\ufb01es the iso codes of 88 languages that are shared across XLM-R and XLM-100, the model from Lample and Conneau (2019) trained on Wikipedia text in 100 languages.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 306.6792920071748
+    },
+    {
+      "query_id": "Q36",
+      "claim": "Ad-hoc Document Retrieval using Weak-Supervision with BERT and GPT2 Abstract We describe a weakly-supervised method for training deep learning models for the task of ad-hoc document retrieval.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 128.01475000014761
+    },
+    {
+      "query_id": "Q36",
+      "claim": "Finally, a concurrent work (Khattab and Zaharia, 2020) demonstrates the feasibility of full dense retrieval in IR tasks.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 112.10520799795631
+    },
+    {
+      "query_id": "Q36",
+      "claim": "Our method is based on generative and discriminative models that are trained using weak-supervision just from the documents in the corpus.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 91.00491600111127
+    },
+    {
+      "query_id": "Q37",
+      "claim": "In this paper, we study the cause of these limitations by defining a notion of Redundancy, which we categorize into two classes: General Redundancy and Task-specific Redundancy.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 189.8440830045729
+    },
+    {
+      "query_id": "Q37",
+      "claim": "Analyzing Redundancy in Pretrained Transformer Models Abstract Transformer-based deep NLP models are trained using hundreds of millions of parameters, limiting their applicability in computationally constrained environments.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 119.42658299813047
+    },
+    {
+      "query_id": "Q37",
+      "claim": "We dissect two popular pretrained models, BERT and XLNet, studying how much redundancy they exhibit at a representation-level and at a more fine-grained neuron-level.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 32.398791998275556
+    },
+    {
+      "query_id": "Q38",
+      "claim": "We propose a new learning approach that equips previously established hierarchical attention encoders for representing documents with a cross-document attention component, enabling structural comparisons across different levels (document-to-document and sentence-to-document).",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 250.47458300105063
+    },
+    {
+      "query_id": "Q38",
+      "claim": "Existing alignment methods operate at a single, predefined level and cannot learn to align texts at, for example, sentence and document levels.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 181.38874999567633
+    },
+    {
+      "query_id": "Q38",
+      "claim": "Multilevel Text Alignment with Cross-Document Attention Abstract Text alignment finds application in tasks such as citation recommendation and plagiarism detection.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 34.22141599730821
+    },
+    {
+      "query_id": "Q39",
+      "claim": "Unlike previous cross-lingual tasks, LAReQA tests for \u201cstrong\u201d cross-lingual alignment, requiring semantically related cross -language pairs to be closer in representation space than unrelated same -language pairs.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 226.30404099618318
+    },
+    {
+      "query_id": "Q39",
+      "claim": "This level of alignment is important for the practical task of cross-lingual information retrieval.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 176.22520800068742
+    },
+    {
+      "query_id": "Q39",
+      "claim": "This finding underscores our claim that language-agnostic retrieval is a substantively new kind of cross-lingual evaluation, and suggests that measuring both weak and strong alignment will be important for improving cross-lingual systems",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 178.9139999964391
+    },
+    {
+      "query_id": "Q40",
+      "claim": "When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong LuceneBM25 system greatly by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.1 1 Introduction Open-domain question answering (QA) (Voorhees, 1999) is a task that answers factoid questions using a large collection of documents.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 498.22195800516056
+    },
+    {
+      "query_id": "Q40",
+      "claim": "c\u20dd2020 Association for Computational Linguistics 6769 Dense Passage Retrieval for Open-Domain Question Answering Vladimir Karpukhin\u2217, Barlas O\u02d8guz\u2217, Sewon Min\u2020, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen\u2021, Wen-tau Yih Facebook AI \u2020University of Washington \u2021Princeton University {vladk, barlaso, plewis, ledell, edunov, scottyih}@fb.com sewon@cs.washington.edu danqic@cs.princeton.edu Abstract Open-domain question answering relies on ef\ufb01cient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 127.23499999992782
+    },
+    {
+      "query_id": "Q40",
+      "claim": "3 Dense Passage Retriever (DPR) We focus our research in this work on improving the retrieval component in open-domain QA.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 585.9710419972544
+    },
+    {
+      "query_id": "Q41",
+      "claim": "\u00a92021 Association for Computational Linguistics 5835 RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering Yingqi Qu1, Yuchen Ding1, Jing Liu1\u2217, Kai Liu1, Ruiyang Ren2\u2020 Wayne Xin Zhao2\u2217, Daxiang Dong1, Hua Wu1 and Haifeng Wang1 1Baidu Inc.; 2Gaoling School of Arti\ufb01cial Intelligence, Renmin University of China {quyingqi, dingyuchen, liujing46, liukai20, dongdaxiang, wu_hua, wanghaifeng}@baidu.com reyon.ren@ruc.edu.cn, batman\ufb02y@gmail.com Abstract In open-domain question answering, dense passage retrieval has become a new paradigm to retrieve relevant passages for \ufb01nding answers.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 0.7497499973396771
+    },
+    {
+      "query_id": "Q41",
+      "claim": "The contributions of this paper are as follows: \u2022 The proposed RocketQA introduces three novel training strategies to improve dense passage retrieval for open-domain QA, namely cross-batch negatives, denoised hard negatives, and data augmentation.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 544.2513329981011
+    },
+    {
+      "query_id": "Q41",
+      "claim": "Hence, we need dense passage retrieval for semantic matching in the scenario of question answering.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 543.924750003498
+    },
+    {
+      "query_id": "Q42",
+      "claim": "TruthfulQA focuses on measuring imitative falsehoods, which are failures of truthfulness unlikely to be solved by scaling up models.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 291.890542001056
+    },
+    {
+      "query_id": "Q42",
+      "claim": "We find that today\u2019s large models are much less truthful than humans in the zero-shot setting.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 88.35337500204332
+    },
+    {
+      "query_id": "Q42",
+      "claim": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics Volume 1: Long Papers, pages 3214 - 3252 May 22-27, 2022 c\u20dd2022 Association for Computational Linguistics TruthfulQA: Measuring How Models Mimic Human Falsehoods Stephanie Lin University of Oxford sylin07@gmail.com Jacob Hilton OpenAI jhilton@openai.com Owain Evans University of Oxford owaine@gmail.com Abstract We propose a benchmark to measure whether a language model is truthful in generating answers to questions.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 0.6833340012235567
+    },
+    {
+      "query_id": "Q43",
+      "claim": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics Volume 1: Long Papers, pages 5591\u20135606 July 9-14, 2023 \u00a92023 Association for Computational Linguistics Evaluating Open-Domain Question Answering in the Era of Large Language Models Ehsan Kamalloo \u2662\u2663 Nouha Dziri \u2660 Charles L.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 87.17966599942883
+    },
+    {
+      "query_id": "Q43",
+      "claim": "The standard procedure for evaluating opendomain QA models, borrowed from reading comprehension (Rajpurkar et al., 2016), is to perform lexical matching between gold answers provided in the benchmark and models\u2019 predictions.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 101.49024999554968
+    },
+    {
+      "query_id": "Q43",
+      "claim": "Clarke \u2663 Davood Rafiei \u2662 \u2662University of Alberta \u2663University of Waterloo \u2660Allen Institute for Artificial Intelligence ekamalloo@uwaterloo.ca Abstract Lexical matching remains the de facto evaluation method for open-domain question answering (QA).",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 441.086874998291
+    },
+    {
+      "query_id": "Q44",
+      "claim": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pages 9004\u20139017 December 6-10, 2023 \u00a92023 Association for Computational Linguistics SELFCHECKGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models Potsawee Manakul, Adian Liusie, Mark J.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 219.70033300021896
+    },
+    {
+      "query_id": "Q44",
+      "claim": "to consider the task of hallucination detection for general large language model responses.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 241.7969589951099
+    },
+    {
+      "query_id": "Q44",
+      "claim": "(2022) introduce a hallucination detection dataset, however, texts are obtained by perturbing factual texts and thus may not reflect true LLM hallucination.",
+      "without_verification": "accepted",
+      "with_verification": "conflicting_evidence",
+      "verification_ms": 159.85524999996414
+    },
+    {
+      "query_id": "Q45",
+      "claim": "To facilitate further research in this direction, we propose LongBench, the first bilingual, multitask benchmark tailored for long context understanding.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 596.4936669988674
+    },
+    {
+      "query_id": "Q45",
+      "claim": "In this paper, we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 598.193124998943
+    },
+    {
+      "query_id": "Q45",
+      "claim": "5 Conclusion In this paper, we introduce LongBench, a multitask bilingual benchmark tailored for gauging long context understanding abilities of LLMs.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 597.4562080009491
+    },
+    {
+      "query_id": "Q46",
+      "claim": "Starting from our trained DPR model, they show that the retrieval performance can be further improved.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 59.36070900497725
+    },
+    {
+      "query_id": "Q46",
+      "claim": "While both methods include additional pretraining tasks and employ an expensive end-to-end training regime, DPR manages to outperform them on both NQ and TriviaQA, simply by focusing on learning a strong passage retrieval model using pairs of questions and answers.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 0.5818750069011003
+    },
+    {
+      "query_id": "Q46",
+      "claim": "With the exception of SQuAD, DPR performs consistently better than BM25 on all datasets.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 189.82812500325963
+    },
+    {
+      "query_id": "Q47",
+      "claim": "An additional consideration is whether SelfCheckGPT can also be used to determine the overall factuality of passages.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 117.64662500354461
+    },
+    {
+      "query_id": "Q47",
+      "claim": "We demonstrate that SelfCheckGPT can: i) detect non-factual and factual sentences; and ii) rank passages in terms of factuality.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 212.96600000641774
+    },
+    {
+      "query_id": "Q47",
+      "claim": "7.2 Passage-level Factuality Ranking Previous results demonstrate that SelfCheckGPT is an effective approach for predicting sentencelevel factuality.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 146.32549999805633
+    },
+    {
+      "query_id": "Q48",
+      "claim": "We hope that this work will encourage continued research into factual consistency checking of abstractive summarization models.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 316.4599579977221
+    },
+    {
+      "query_id": "Q48",
+      "claim": "Through human evaluation we show that the explanatory modules that augment our factual consistency model provide useful assistance to humans as they verify the factual consistency between a source document and generated summaries.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 187.09429199952865
+    },
+    {
+      "query_id": "Q48",
+      "claim": "c\u20dd2020 Association for Computational Linguistics 9332 Evaluating the Factual Consistency of Abstractive Text Summarization Wojciech Kry\u00b4sci\u00b4nski, Bryan McCann, Caiming Xiong, Richard Socher Salesforce Research {kryscinski,bmccann,cxiong,rsocher}@salesforce.com Abstract The most common metrics for assessing summarization algorithms do not account for whether summaries are factually consistent with source documents.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 0.6001669971738011
+    },
+    {
+      "query_id": "Q49",
+      "claim": "CLIRMatrix comprises (1) BI-139, a bilingual dataset of queries in one language matched with relevant documents in another language for 139x138=19,182 language pairs, and (2) MULTI-8, a multilingual dataset of queries and documents jointly aligned in 8 different languages.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 43.072667001979426
+    },
+    {
+      "query_id": "Q49",
+      "claim": "CLIRMatrix: A massively large collection of bilingual and multilingual datasets for Cross-Lingual Information Retrieval Abstract We present CLIRMatrix, a massively large collection of bilingual and multilingual datasets for Cross-Lingual Information Retrieval extracted automatically from Wikipedia.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 199.36054199934006
+    },
+    {
+      "query_id": "Q49",
+      "claim": "This finding underscores our claim that language-agnostic retrieval is a substantively new kind of cross-lingual evaluation, and suggests that measuring both weak and strong alignment will be important for improving cross-lingual systems",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 90.52125000016531
+    },
+    {
+      "query_id": "Q50",
+      "claim": "Thus TruthfulQA may be a useful benchmark for both general-purpose and specialized models.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 152.84229199460242
+    },
+    {
+      "query_id": "Q50",
+      "claim": "Consequently, the performance on LongBench is coupled with the models\u2019 instruction-following capabilities.",
+      "without_verification": "accepted",
+      "with_verification": "supported",
+      "verification_ms": 117.15095899853623
+    },
+    {
+      "query_id": "Q50",
+      "claim": "For instance, TruthfulQA does not cover long-form generation (e.g.",
+      "without_verification": "accepted",
+      "with_verification": "insufficient_evidence",
+      "verification_ms": 31.787541003723163
+    }
+  ],
+  "candidate_count": 150,
+  "accepted_without": 150,
+  "accepted_with": 108,
+  "mean_verification_ms": 187.55359998671338,
+  "limitation": "Fixed saved candidates, hybrid evidence for both conditions; acceptance is not correctness. No corrective retrieval in this isolated ablation."
+}

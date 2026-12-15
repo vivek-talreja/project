@@ -1,0 +1,813 @@
+[
+  {
+    "doc_id": "2020.emnlp-main.550",
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "year": 2020,
+    "authors": [
+      "Vladimir Karpukhin",
+      "Barlas Oguz",
+      "Sewon Min",
+      "Patrick Lewis",
+      "Ledell Wu",
+      "Sergey Edunov",
+      "Danqi Chen",
+      "Wen-tau Yih"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.550/",
+    "json": "data/raw/metadata/2020.emnlp-main.550.json",
+    "html": "data/raw/html/2020.emnlp-main.550.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2020.emnlp-main.550.pdf"
+  },
+  {
+    "doc_id": "2020.emnlp-main.750",
+    "title": "Evaluating the Factual Consistency of Abstractive Text Summarization",
+    "year": 2020,
+    "authors": [
+      "Wojciech Kry\u015bci\u0144ski",
+      "Bryan McCann",
+      "Caiming Xiong",
+      "Richard Socher"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.750/",
+    "json": "data/raw/metadata/2020.emnlp-main.750.json",
+    "html": "data/raw/html/2020.emnlp-main.750.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2020.emnlp-main.750.pdf"
+  },
+  {
+    "doc_id": "2020.acl-main.747",
+    "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+    "year": 2020,
+    "authors": [
+      "Alexis Conneau",
+      "Kartikay Khandelwal",
+      "Naman Goyal",
+      "Vishrav Chaudhary",
+      "Guillaume Wenzek",
+      "Francisco Guzm\u00e1n",
+      "\u00c9douard Grave",
+      "Myle Ott",
+      "Luke Zettlemoyer",
+      "Veselin Stoyanov"
+    ],
+    "url": "https://aclanthology.org/2020.acl-main.747/",
+    "json": "data/raw/metadata/2020.acl-main.747.json",
+    "html": "data/raw/html/2020.acl-main.747.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2020.acl-main.747.pdf"
+  },
+  {
+    "doc_id": "2021.naacl-main.466",
+    "title": "RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering",
+    "year": 2021,
+    "authors": [
+      "Yingqi Qu",
+      "Yuchen Ding",
+      "Jing Liu",
+      "Kai Liu",
+      "Ruiyang Ren",
+      "Wayne Xin Zhao",
+      "Daxiang Dong",
+      "Hua Wu (\u5434\u534e)",
+      "Haifeng Wang"
+    ],
+    "url": "https://aclanthology.org/2021.naacl-main.466/",
+    "json": "data/raw/metadata/2021.naacl-main.466.json",
+    "html": "data/raw/html/2021.naacl-main.466.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2021.naacl-main.466.pdf"
+  },
+  {
+    "doc_id": "2021.acl-long.340",
+    "title": "Intent Classification and Slot Filling for Privacy Policies",
+    "year": 2021,
+    "authors": [
+      "Wasi Ahmad",
+      "Jianfeng Chi",
+      "Tu Le",
+      "Thomas Norton",
+      "Yuan Tian",
+      "Kai-Wei Chang"
+    ],
+    "url": "https://aclanthology.org/2021.acl-long.340/",
+    "json": "data/raw/metadata/2021.acl-long.340.json",
+    "html": "data/raw/html/2021.acl-long.340.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2021.acl-long.340.pdf"
+  },
+  {
+    "doc_id": "2022.acl-long.37",
+    "title": "Modeling Hierarchical Syntax Structure with Triplet Position for Source Code Summarization",
+    "year": 2022,
+    "authors": [
+      "Juncai Guo",
+      "Jin Liu",
+      "Yao Wan",
+      "Li Li",
+      "Pingyi Zhou"
+    ],
+    "url": "https://aclanthology.org/2022.acl-long.37/",
+    "json": "data/raw/metadata/2022.acl-long.37.json",
+    "html": "data/raw/html/2022.acl-long.37.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2022.acl-long.37.pdf"
+  },
+  {
+    "doc_id": "2022.acl-long.229",
+    "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+    "year": 2022,
+    "authors": [
+      "Stephanie Lin",
+      "Jacob Hilton",
+      "Owain Evans"
+    ],
+    "url": "https://aclanthology.org/2022.acl-long.229/",
+    "json": "data/raw/metadata/2022.acl-long.229.json",
+    "html": "data/raw/html/2022.acl-long.229.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2022.acl-long.229.pdf"
+  },
+  {
+    "doc_id": "2022.emnlp-main.42",
+    "title": "Generative Language Models for Paragraph-Level Question Generation",
+    "year": 2022,
+    "authors": [
+      "Asahi Ushio",
+      "Fernando Alva-Manchego",
+      "Jose Camacho-Collados"
+    ],
+    "url": "https://aclanthology.org/2022.emnlp-main.42/",
+    "json": "data/raw/metadata/2022.emnlp-main.42.json",
+    "html": "data/raw/html/2022.emnlp-main.42.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2022.emnlp-main.42.pdf"
+  },
+  {
+    "doc_id": "2023.acl-long.368",
+    "title": "Trillion Dollar Words: A New Financial Dataset, Task & Market Analysis",
+    "year": 2023,
+    "authors": [
+      "Agam Shah",
+      "Suvan Paturi",
+      "Sudheer Chava"
+    ],
+    "url": "https://aclanthology.org/2023.acl-long.368/",
+    "json": "data/raw/metadata/2023.acl-long.368.json",
+    "html": "data/raw/html/2023.acl-long.368.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2023.acl-long.368.pdf"
+  },
+  {
+    "doc_id": "2023.acl-long.307",
+    "title": "Evaluating Open-Domain Question Answering in the Era of Large Language Models",
+    "year": 2023,
+    "authors": [
+      "Ehsan Kamalloo",
+      "Nouha Dziri",
+      "Charles L. A. Clarke",
+      "Davood Rafiei"
+    ],
+    "url": "https://aclanthology.org/2023.acl-long.307/",
+    "json": "data/raw/metadata/2023.acl-long.307.json",
+    "html": "data/raw/html/2023.acl-long.307.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2023.acl-long.307.pdf"
+  },
+  {
+    "doc_id": "2023.emnlp-main.557",
+    "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+    "year": 2023,
+    "authors": [
+      "Potsawee Manakul",
+      "Adian Liusie",
+      "Mark Gales"
+    ],
+    "url": "https://aclanthology.org/2023.emnlp-main.557/",
+    "json": "data/raw/metadata/2023.emnlp-main.557.json",
+    "html": "data/raw/html/2023.emnlp-main.557.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2023.emnlp-main.557.pdf"
+  },
+  {
+    "doc_id": "2024.acl-long.172",
+    "title": "LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding",
+    "year": 2024,
+    "authors": [
+      "Yushi Bai",
+      "Xin Lv",
+      "Jiajie Zhang",
+      "Hongchang Lyu",
+      "Jiankai Tang",
+      "Zhidian Huang",
+      "Zhengxiao Du",
+      "Xiao Liu",
+      "Aohan Zeng",
+      "Lei Hou",
+      "Yuxiao Dong",
+      "Jie Tang",
+      "Juanzi Li"
+    ],
+    "url": "https://aclanthology.org/2024.acl-long.172/",
+    "json": "data/raw/metadata/2024.acl-long.172.json",
+    "html": "data/raw/html/2024.acl-long.172.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "pdf": "data/raw/pdf/2024.acl-long.172.pdf"
+  },
+  {
+    "doc_id": "2020.emnlp-main.17",
+    "title": "Repulsive Attention: Rethinking Multi-head Attention as Bayesian Inference",
+    "year": 2020,
+    "authors": [
+      "Bang An",
+      "Jie Lyu",
+      "Zhenyi Wang",
+      "Chunyuan Li",
+      "Changwei Hu",
+      "Fei Tan",
+      "Ruiyi Zhang",
+      "Yifan Hu",
+      "Changyou Chen"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.17/",
+    "json": "data/raw/metadata/2020.emnlp-main.17.json",
+    "html": "data/raw/html/2020.emnlp-main.17.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.18",
+    "title": "KERMIT: Complementing Transformer Architectures with Encoders of Explicit Syntactic Interpretations",
+    "year": 2020,
+    "authors": [
+      "Fabio Massimo Zanzotto",
+      "Andrea Santilli",
+      "Leonardo Ranaldi",
+      "Dario Onorati",
+      "Pierfrancesco Tommasino",
+      "Francesca Fallucchi"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.18/",
+    "json": "data/raw/metadata/2020.emnlp-main.18.json",
+    "html": "data/raw/html/2020.emnlp-main.18.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.35",
+    "title": "Friendly Topic Assistant for Transformer Based Abstractive Summarization",
+    "year": 2020,
+    "authors": [
+      "Zhengjue Wang",
+      "Zhibin Duan",
+      "Hao Zhang",
+      "Chaojie Wang",
+      "Long Tian",
+      "Bo Chen",
+      "Mingyuan Zhou"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.35/",
+    "json": "data/raw/metadata/2020.emnlp-main.35.json",
+    "html": "data/raw/html/2020.emnlp-main.35.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.81",
+    "title": "Long-Short Term Masking Transformer: A Simple but Effective Baseline for Document-level Neural Machine Translation",
+    "year": 2020,
+    "authors": [
+      "Pei Zhang",
+      "Boxing Chen",
+      "Niyu Ge",
+      "Kai Fan"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.81/",
+    "json": "data/raw/metadata/2020.emnlp-main.81.json",
+    "html": "data/raw/html/2020.emnlp-main.81.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.108",
+    "title": "Coupled Hierarchical Transformer for Stance-Aware Rumor Verification in Social Media Conversations",
+    "year": 2020,
+    "authors": [
+      "Jianfei Yu",
+      "Jing Jiang",
+      "Ling Min Serena Khoo",
+      "Hai Leong Chieu",
+      "Rui Xia"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.108/",
+    "json": "data/raw/metadata/2020.emnlp-main.108.json",
+    "html": "data/raw/html/2020.emnlp-main.108.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.112",
+    "title": "Generating Radiology Reports via Memory-driven Transformer",
+    "year": 2020,
+    "authors": [
+      "Zhihong Chen",
+      "Yan Song",
+      "Tsung-Hui Chang",
+      "Xiang Wan"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.112/",
+    "json": "data/raw/metadata/2020.emnlp-main.112.json",
+    "html": "data/raw/html/2020.emnlp-main.112.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.122",
+    "title": "A Bilingual Generative Transformer for Semantic Sentence Embedding",
+    "year": 2020,
+    "authors": [
+      "John Wieting",
+      "Graham Neubig",
+      "Taylor Berg-Kirkpatrick"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.122/",
+    "json": "data/raw/metadata/2020.emnlp-main.122.json",
+    "html": "data/raw/html/2020.emnlp-main.122.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.126",
+    "title": "Table Fact Verification with Structure-Aware Transformer",
+    "year": 2020,
+    "authors": [
+      "Hongzhi Zhang",
+      "Yingyao Wang",
+      "Sirui Wang",
+      "Xuezhi Cao",
+      "Fuzheng Zhang",
+      "Zhongyuan Wang"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.126/",
+    "json": "data/raw/metadata/2020.emnlp-main.126.json",
+    "html": "data/raw/html/2020.emnlp-main.126.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.148",
+    "title": "Structured Attention for Unsupervised Dialogue Structure Induction",
+    "year": 2020,
+    "authors": [
+      "Liang Qiu",
+      "Yizhou Zhao",
+      "Weiyan Shi",
+      "Yuan Liang",
+      "Feng Shi",
+      "Tao Yuan",
+      "Zhou Yu",
+      "Song-chun Zhu"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.148/",
+    "json": "data/raw/metadata/2020.emnlp-main.148.json",
+    "html": "data/raw/html/2020.emnlp-main.148.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.168",
+    "title": "Retrofitting Structure-aware Transformer Language Model for End Tasks",
+    "year": 2020,
+    "authors": [
+      "Hao Fei",
+      "Yafeng Ren",
+      "Donghong Ji"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.168/",
+    "json": "data/raw/metadata/2020.emnlp-main.168.json",
+    "html": "data/raw/html/2020.emnlp-main.168.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.173",
+    "title": "Exploring Logically Dependent Multi-task Learning with Causal Inference",
+    "year": 2020,
+    "authors": [
+      "Wenqing Chen",
+      "Jidong Tian",
+      "Liqiang Xiao",
+      "Hao He",
+      "Yaohui Jin"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.173/",
+    "json": "data/raw/metadata/2020.emnlp-main.173.json",
+    "html": "data/raw/html/2020.emnlp-main.173.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.191",
+    "title": "Discern: Discourse-Aware Entailment Reasoning Network for Conversational Machine Reading",
+    "year": 2020,
+    "authors": [
+      "Yifan Gao",
+      "Chien-Sheng Wu",
+      "Jingjing Li",
+      "Shafiq Joty",
+      "Steven C.H. Hoi",
+      "Caiming Xiong",
+      "Irwin King",
+      "Michael R. Lyu"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.191/",
+    "json": "data/raw/metadata/2020.emnlp-main.191.json",
+    "html": "data/raw/html/2020.emnlp-main.191.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.192",
+    "title": "A Method for Building a Commonsense Inference Dataset based on Basic Events",
+    "year": 2020,
+    "authors": [
+      "Kazumasa Omura",
+      "Daisuke Kawahara",
+      "Sadao Kurohashi"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.192/",
+    "json": "data/raw/metadata/2020.emnlp-main.192.json",
+    "html": "data/raw/html/2020.emnlp-main.192.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.203",
+    "title": "Towards Reasonably-Sized Character-Level Transformer NMT by Finetuning Subword Systems",
+    "year": 2020,
+    "authors": [
+      "Jind\u0159ich Libovick\u00fd",
+      "Alexander Fraser"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.203/",
+    "json": "data/raw/metadata/2020.emnlp-main.203.json",
+    "html": "data/raw/html/2020.emnlp-main.203.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.204",
+    "title": "Transfer Learning and Distant Supervision for Multilingual Transformer Models: A Study on African Languages",
+    "year": 2020,
+    "authors": [
+      "Michael A. Hedderich",
+      "David Ifeoluwa Adelani",
+      "Dawei Zhu",
+      "Jesujoba Alabi",
+      "Udia Markus",
+      "Dietrich Klakow"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.204/",
+    "json": "data/raw/metadata/2020.emnlp-main.204.json",
+    "html": "data/raw/html/2020.emnlp-main.204.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.211",
+    "title": "Losing Heads in the Lottery: Pruning Transformer Attention in Neural Machine Translation",
+    "year": 2020,
+    "authors": [
+      "Maximiliana Behnke",
+      "Kenneth Heafield"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.211/",
+    "json": "data/raw/metadata/2020.emnlp-main.211.json",
+    "html": "data/raw/html/2020.emnlp-main.211.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.212",
+    "title": "Towards Enhancing Faithfulness for Neural Machine Translation",
+    "year": 2020,
+    "authors": [
+      "Rongxiang Weng",
+      "Heng Yu",
+      "Xiangpeng Wei",
+      "Weihua Luo"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.212/",
+    "json": "data/raw/metadata/2020.emnlp-main.212.json",
+    "html": "data/raw/html/2020.emnlp-main.212.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.225",
+    "title": "Discourse Self-Attention for Discourse Element Identification in Argumentative Student Essays",
+    "year": 2020,
+    "authors": [
+      "Wei Song",
+      "Ziyao Song",
+      "Ruiji Fu",
+      "Lizhen Liu",
+      "Miaomiao Cheng",
+      "Ting Liu"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.225/",
+    "json": "data/raw/metadata/2020.emnlp-main.225.json",
+    "html": "data/raw/html/2020.emnlp-main.225.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.243",
+    "title": "Slot Attention with Value Normalization for Multi-Domain Dialogue State Tracking",
+    "year": 2020,
+    "authors": [
+      "Yexiang Wang",
+      "Yi Guo",
+      "Siqi Zhu"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.243/",
+    "json": "data/raw/metadata/2020.emnlp-main.243.json",
+    "html": "data/raw/html/2020.emnlp-main.243.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.245",
+    "title": "Multi-Step Inference for Reasoning Over Paragraphs",
+    "year": 2020,
+    "authors": [
+      "Jiangming Liu",
+      "Matt Gardner",
+      "Shay B. Cohen",
+      "Mirella Lapata"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.245/",
+    "json": "data/raw/metadata/2020.emnlp-main.245.json",
+    "html": "data/raw/html/2020.emnlp-main.245.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.260",
+    "title": "On the weak link between importance and prunability of attention heads",
+    "year": 2020,
+    "authors": [
+      "Aakriti Budhraja",
+      "Madhura Pande",
+      "Preksha Nema",
+      "Pratyush Kumar",
+      "Mitesh M. Khapra"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.260/",
+    "json": "data/raw/metadata/2020.emnlp-main.260.json",
+    "html": "data/raw/html/2020.emnlp-main.260.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.268",
+    "title": "Cross-Media Keyphrase Prediction: A Unified Framework with Multi-Modality Multi-Head Attention and Image Wordings",
+    "year": 2020,
+    "authors": [
+      "Yue Wang",
+      "Jing Li",
+      "Michael R. Lyu",
+      "Irwin King"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.268/",
+    "json": "data/raw/metadata/2020.emnlp-main.268.json",
+    "html": "data/raw/html/2020.emnlp-main.268.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.312",
+    "title": "Assessing the Helpfulness of Learning Materials with Inference-Based Learner-Like Agent",
+    "year": 2020,
+    "authors": [
+      "Yun-Hsuan Jen",
+      "Chieh-Yang Huang",
+      "MeiHua Chen",
+      "Ting-Hao Huang",
+      "Lun-Wei Ku"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.312/",
+    "json": "data/raw/metadata/2020.emnlp-main.312.json",
+    "html": "data/raw/html/2020.emnlp-main.312.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.317",
+    "title": "Attention Is All You Need for Chinese Word Segmentation",
+    "year": 2020,
+    "authors": [
+      "Sufeng Duan",
+      "Hai Zhao (\u8d75\u6d77)"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.317/",
+    "json": "data/raw/metadata/2020.emnlp-main.317.json",
+    "html": "data/raw/html/2020.emnlp-main.317.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.340",
+    "title": "CLIRMatrix: A massively large collection of bilingual and multilingual datasets for Cross-Lingual Information Retrieval",
+    "year": 2020,
+    "authors": [
+      "Shuo Sun",
+      "Kevin Duh"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.340/",
+    "json": "data/raw/metadata/2020.emnlp-main.340.json",
+    "html": "data/raw/html/2020.emnlp-main.340.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.343",
+    "title": "Ad-hoc Document Retrieval using Weak-Supervision with BERT and GPT2",
+    "year": 2020,
+    "authors": [
+      "Yosi Mass",
+      "Haggai Roitman"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.343/",
+    "json": "data/raw/metadata/2020.emnlp-main.343.json",
+    "html": "data/raw/html/2020.emnlp-main.343.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.380",
+    "title": "Text Segmentation by Cross Segment Attention",
+    "year": 2020,
+    "authors": [
+      "Michal Lukasik",
+      "Boris Dadachev",
+      "Kishore Papineni",
+      "Gon\u00e7alo Sim\u00f5es"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.380/",
+    "json": "data/raw/metadata/2020.emnlp-main.380.json",
+    "html": "data/raw/html/2020.emnlp-main.380.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.381",
+    "title": "RussianSuperGLUE: A Russian Language Understanding Evaluation Benchmark",
+    "year": 2020,
+    "authors": [
+      "Tatiana Shavrina",
+      "Alena Fenogenova",
+      "Emelyanov Anton",
+      "Denis Shevelev",
+      "Ekaterina Artemova",
+      "Valentin Malykh",
+      "Vladislav Mikhailov",
+      "Maria Tikhonova",
+      "Andrey Chertok",
+      "Andrey Evlampiev"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.381/",
+    "json": "data/raw/metadata/2020.emnlp-main.381.json",
+    "html": "data/raw/html/2020.emnlp-main.381.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.398",
+    "title": "Analyzing Redundancy in Pretrained Transformer Models",
+    "year": 2020,
+    "authors": [
+      "Fahim Dalvi",
+      "Hassan Sajjad",
+      "Nadir Durrani",
+      "Yonatan Belinkov"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.398/",
+    "json": "data/raw/metadata/2020.emnlp-main.398.json",
+    "html": "data/raw/html/2020.emnlp-main.398.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.399",
+    "title": "Be More with Less: Hypergraph Attention Networks for Inductive Text Classification",
+    "year": 2020,
+    "authors": [
+      "Kaize Ding",
+      "Jianling Wang",
+      "Jundong Li",
+      "Dingcheng Li",
+      "Huan Liu"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.399/",
+    "json": "data/raw/metadata/2020.emnlp-main.399.json",
+    "html": "data/raw/html/2020.emnlp-main.399.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.407",
+    "title": "Multilevel Text Alignment with Cross-Document Attention",
+    "year": 2020,
+    "authors": [
+      "Xuhui Zhou",
+      "Nikolaos Pappas",
+      "Noah A. Smith"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.407/",
+    "json": "data/raw/metadata/2020.emnlp-main.407.json",
+    "html": "data/raw/html/2020.emnlp-main.407.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.411",
+    "title": "Discriminative Nearest Neighbor Few-Shot Intent Detection by Transferring Natural Language Inference",
+    "year": 2020,
+    "authors": [
+      "Jianguo Zhang",
+      "Kazuma Hashimoto",
+      "Wenhao Liu",
+      "Chien-Sheng Wu",
+      "Yao Wan",
+      "Philip S. Yu",
+      "Richard Socher",
+      "Caiming Xiong"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.411/",
+    "json": "data/raw/metadata/2020.emnlp-main.411.json",
+    "html": "data/raw/html/2020.emnlp-main.411.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.441",
+    "title": "ISAAQ - Mastering Textbook Questions with Pre-trained Transformers and Bottom-Up and Top-Down Attention",
+    "year": 2020,
+    "authors": [
+      "Jos\u00e9 Manuel G\u00f3mez-P\u00e9rez",
+      "Ra\u00fal Ortega"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.441/",
+    "json": "data/raw/metadata/2020.emnlp-main.441.json",
+    "html": "data/raw/html/2020.emnlp-main.441.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.444",
+    "title": "Unsupervised Natural Language Inference via Decoupled Multimodal Contrastive Learning",
+    "year": 2020,
+    "authors": [
+      "Wanyun Cui",
+      "Guangyu Zheng",
+      "Wei Wang"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.444/",
+    "json": "data/raw/metadata/2020.emnlp-main.444.json",
+    "html": "data/raw/html/2020.emnlp-main.444.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.465",
+    "title": "Inference Strategies for Machine Translation with Conditional Masking",
+    "year": 2020,
+    "authors": [
+      "Julia Kreutzer",
+      "George Foster",
+      "Colin Cherry"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.465/",
+    "json": "data/raw/metadata/2020.emnlp-main.465.json",
+    "html": "data/raw/html/2020.emnlp-main.465.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.473",
+    "title": "Investigating African-American Vernacular English in Transformer-Based Text Generation",
+    "year": 2020,
+    "authors": [
+      "Sophie Groenwold",
+      "Lily Ou",
+      "Aesha Parekh",
+      "Samhita Honnavalli",
+      "Sharon Levy",
+      "Diba Mirza",
+      "William Yang Wang"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.473/",
+    "json": "data/raw/metadata/2020.emnlp-main.473.json",
+    "html": "data/raw/html/2020.emnlp-main.473.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.477",
+    "title": "LAReQA: Language-Agnostic Answer Retrieval from a Multilingual Pool",
+    "year": 2020,
+    "authors": [
+      "Uma Roy",
+      "Noah Constant",
+      "Rami Al-Rfou\u2019",
+      "Aditya Barua",
+      "Aaron Phillips",
+      "Yinfei Yang"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.477/",
+    "json": "data/raw/metadata/2020.emnlp-main.477.json",
+    "html": "data/raw/html/2020.emnlp-main.477.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "doc_id": "2020.emnlp-main.479",
+    "title": "X-FACTR: Multilingual Factual Knowledge Retrieval from Pretrained Language Models",
+    "year": 2020,
+    "authors": [
+      "Zhengbao Jiang",
+      "Antonios Anastasopoulos",
+      "Jun Araki",
+      "Haibo Ding",
+      "Graham Neubig"
+    ],
+    "url": "https://aclanthology.org/2020.emnlp-main.479/",
+    "json": "data/raw/metadata/2020.emnlp-main.479.json",
+    "html": "data/raw/html/2020.emnlp-main.479.html",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  }
+]

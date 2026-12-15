@@ -1,0 +1,2671 @@
+{
+  "summary": {
+    "bm25": {
+      "recall": 0.99,
+      "mrr": 0.9866666666666667,
+      "ndcg": 0.9822629438553092,
+      "latency_ms": 57.009490740310866,
+      "median_latency_ms": 50.871125004050555
+    },
+    "semantic": {
+      "recall": 0.99,
+      "mrr": 0.9466666666666667,
+      "ndcg": 0.9527373241410257,
+      "latency_ms": 49.39684256052715,
+      "median_latency_ms": 23.867145995609462
+    },
+    "hybrid": {
+      "recall": 1.0,
+      "mrr": 0.98,
+      "ndcg": 0.9852371901428583,
+      "latency_ms": 63.500138420495205,
+      "median_latency_ms": 61.919500498333946
+    },
+    "auto": {
+      "recall": 1.0,
+      "mrr": 0.9566666666666667,
+      "ndcg": 0.9678557852142875,
+      "latency_ms": 43.48600996017922,
+      "median_latency_ms": 23.898916500911582
+    }
+  },
+  "records": [
+    {
+      "query_id": "Q01",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 241.582707996713,
+      "retrieved": [
+        "2020.emnlp-main.550",
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q01",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575,
+      "latency_ms": 800.0771250008256,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q01",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 69.7433750028722,
+      "retrieved": [
+        "2020.emnlp-main.550",
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q01",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575,
+      "latency_ms": 22.45470799971372,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 52.87541600409895,
+      "retrieved": [
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 108.13487500126939,
+      "retrieved": [
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.93120899843052,
+      "retrieved": [
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.388375000446104,
+      "retrieved": [
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 52.97962499753339,
+      "retrieved": [
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 298.3869590025279,
+      "retrieved": [
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 70.6298750010319,
+      "retrieved": [
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.311750002903864,
+      "retrieved": [
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 51.831165998009965,
+      "retrieved": [
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.571042002004106,
+      "retrieved": [
+        "2020.emnlp-main.750",
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 63.81862499983981,
+      "retrieved": [
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 24.02658299979521,
+      "retrieved": [
+        "2020.emnlp-main.750",
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 54.27537499781465,
+      "retrieved": [
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.355999997875188,
+      "retrieved": [
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 62.14008299866691,
+      "retrieved": [
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 25.608749994717073,
+      "retrieved": [
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 56.66745799680939,
+      "retrieved": [
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 96.57504200004041,
+      "retrieved": [
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 71.42450000537792,
+      "retrieved": [
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.537542005011346,
+      "retrieved": [
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 49.94354100199416,
+      "retrieved": [
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575,
+      "latency_ms": 26.77120899898,
+      "retrieved": [
+        "2023.acl-long.307",
+        "2021.naacl-main.466",
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 58.92537500039907,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575,
+      "latency_ms": 21.011042001191527,
+      "retrieved": [
+        "2023.acl-long.307",
+        "2021.naacl-main.466",
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 46.813208995445166,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2020.emnlp-main.465"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 24.688624995178543,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2022.emnlp-main.42"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 64.10583400429459,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2020.emnlp-main.465"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.2834580054041,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2022.emnlp-main.42"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 66.6223340012948,
+      "retrieved": [
+        "2021.acl-long.340"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 27.229999999690335,
+      "retrieved": [
+        "2021.acl-long.340"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 68.5520409970195,
+      "retrieved": [
+        "2021.acl-long.340"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 27.803457996924408,
+      "retrieved": [
+        "2021.acl-long.340"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 64.18833300267579,
+      "retrieved": [
+        "2021.acl-long.340"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 25.189708001562394,
+      "retrieved": [
+        "2021.acl-long.340"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.87754200072959,
+      "retrieved": [
+        "2021.acl-long.340"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "strategy": "auto",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 62.74391699844273,
+      "retrieved": [
+        "2021.acl-long.340"
+      ]
+    },
+    {
+      "query_id": "Q11",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg": 0.5,
+      "latency_ms": 50.47591600305168,
+      "retrieved": [
+        "2020.emnlp-main.399",
+        "2020.emnlp-main.245",
+        "2022.acl-long.37",
+        "2020.emnlp-main.18"
+      ]
+    },
+    {
+      "query_id": "Q11",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 32.033250005042646,
+      "retrieved": [
+        "2022.acl-long.37"
+      ]
+    },
+    {
+      "query_id": "Q11",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575,
+      "latency_ms": 62.188542004150804,
+      "retrieved": [
+        "2020.emnlp-main.399",
+        "2022.acl-long.37",
+        "2020.emnlp-main.245"
+      ]
+    },
+    {
+      "query_id": "Q11",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.35391700034961,
+      "retrieved": [
+        "2022.acl-long.37"
+      ]
+    },
+    {
+      "query_id": "Q12",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 51.87587500404334,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q12",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 27.298291002807673,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q12",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.698958998022135,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q12",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 24.787166999885812,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q13",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 48.621416004607454,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q13",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 25.30562500032829,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q13",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.79820800025482,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q13",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 25.612915997044183,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q14",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 51.00825000408804,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q14",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 25.052333003259264,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q14",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 88.40041700022994,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q14",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 26.9854590005707,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q15",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 49.72112499672221,
+      "retrieved": [
+        "2022.emnlp-main.42"
+      ]
+    },
+    {
+      "query_id": "Q15",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.82183299778262,
+      "retrieved": [
+        "2022.emnlp-main.42"
+      ]
+    },
+    {
+      "query_id": "Q15",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.54283300566021,
+      "retrieved": [
+        "2022.emnlp-main.42"
+      ]
+    },
+    {
+      "query_id": "Q15",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.588542004290503,
+      "retrieved": [
+        "2022.emnlp-main.42"
+      ]
+    },
+    {
+      "query_id": "Q16",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 51.71108299691696,
+      "retrieved": [
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q16",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.54800000466639,
+      "retrieved": [
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q16",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 62.79945899586892,
+      "retrieved": [
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q16",
+      "strategy": "auto",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.5152919999673,
+      "retrieved": [
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q17",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 50.472083006752655,
+      "retrieved": [
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q17",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.627042002568487,
+      "retrieved": [
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q17",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 60.90991700330051,
+      "retrieved": [
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q17",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.070582999731414,
+      "retrieved": [
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q18",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 53.2537079998292,
+      "retrieved": [
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q18",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.942375006095972,
+      "retrieved": [
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q18",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.4163339996594,
+      "retrieved": [
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q18",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 25.391750001290347,
+      "retrieved": [
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q19",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 49.68541700509377,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q19",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.410375004459638,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q19",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 59.93179199867882,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q19",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.38979200430913,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q20",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 50.50883300282294,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q20",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 25.294332997873425,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q20",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 62.650375002704095,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q20",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 26.95020799728809,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q21",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 58.21004099561833,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q21",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.700625002675224,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q21",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 67.77412499650382,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q21",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 21.883458997763228,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q22",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 52.00545900152065,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q22",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 24.14337499794783,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q22",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.6668330039829,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q22",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.544666000816505,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q23",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 49.851709001814015,
+      "retrieved": [
+        "2020.emnlp-main.17",
+        "2020.emnlp-main.268",
+        "2022.acl-long.37"
+      ]
+    },
+    {
+      "query_id": "Q23",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 26.448625001648907,
+      "retrieved": [
+        "2020.emnlp-main.17",
+        "2020.emnlp-main.260",
+        "2022.acl-long.37"
+      ]
+    },
+    {
+      "query_id": "Q23",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.96791600086726,
+      "retrieved": [
+        "2020.emnlp-main.17",
+        "2022.acl-long.37",
+        "2020.emnlp-main.268"
+      ]
+    },
+    {
+      "query_id": "Q23",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.586791001434904,
+      "retrieved": [
+        "2020.emnlp-main.17",
+        "2020.emnlp-main.260",
+        "2022.acl-long.37"
+      ]
+    },
+    {
+      "query_id": "Q24",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 50.28733299695887,
+      "retrieved": [
+        "2020.emnlp-main.18",
+        "2020.emnlp-main.380",
+        "2022.acl-long.229",
+        "2020.emnlp-main.203",
+        "2020.emnlp-main.35"
+      ]
+    },
+    {
+      "query_id": "Q24",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.982958002306987,
+      "retrieved": [
+        "2020.emnlp-main.18",
+        "2022.acl-long.37",
+        "2020.emnlp-main.203"
+      ]
+    },
+    {
+      "query_id": "Q24",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 59.23579200316453,
+      "retrieved": [
+        "2020.emnlp-main.18",
+        "2020.emnlp-main.203",
+        "2020.emnlp-main.380",
+        "2022.acl-long.37",
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q24",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.553415998118,
+      "retrieved": [
+        "2020.emnlp-main.18",
+        "2022.acl-long.37",
+        "2020.emnlp-main.203"
+      ]
+    },
+    {
+      "query_id": "Q25",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 49.54983300558524,
+      "retrieved": [
+        "2020.emnlp-main.35",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q25",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.924916997202672,
+      "retrieved": [
+        "2020.emnlp-main.35",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q25",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.765541999193374,
+      "retrieved": [
+        "2020.emnlp-main.35",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q25",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 24.06524999969406,
+      "retrieved": [
+        "2020.emnlp-main.35",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q26",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 49.96137499983888,
+      "retrieved": [
+        "2020.emnlp-main.81",
+        "2020.emnlp-main.465",
+        "2021.naacl-main.466",
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q26",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg": 0.5,
+      "latency_ms": 23.130042005504947,
+      "retrieved": [
+        "2022.emnlp-main.42",
+        "2021.naacl-main.466",
+        "2020.emnlp-main.81",
+        "2022.acl-long.37",
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q26",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 60.66937500145286,
+      "retrieved": [
+        "2020.emnlp-main.81",
+        "2022.emnlp-main.42",
+        "2020.emnlp-main.465",
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q26",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg": 0.5,
+      "latency_ms": 23.95987499767216,
+      "retrieved": [
+        "2022.emnlp-main.42",
+        "2021.naacl-main.466",
+        "2020.emnlp-main.81",
+        "2022.acl-long.37",
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q27",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 53.16166699776659,
+      "retrieved": [
+        "2020.emnlp-main.108",
+        "2022.acl-long.37",
+        "2023.emnlp-main.557",
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q27",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.68049999838695,
+      "retrieved": [
+        "2020.emnlp-main.108",
+        "2020.emnlp-main.750",
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q27",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 63.622749999922235,
+      "retrieved": [
+        "2020.emnlp-main.108",
+        "2023.emnlp-main.557",
+        "2023.acl-long.368",
+        "2022.acl-long.37"
+      ]
+    },
+    {
+      "query_id": "Q27",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.488499998871703,
+      "retrieved": [
+        "2020.emnlp-main.108",
+        "2020.emnlp-main.750",
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q28",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 50.56170799798565,
+      "retrieved": [
+        "2020.emnlp-main.122",
+        "2023.acl-long.307",
+        "2020.emnlp-main.340",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q28",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.294125003099907,
+      "retrieved": [
+        "2020.emnlp-main.122",
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q28",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 60.36383299942827,
+      "retrieved": [
+        "2020.emnlp-main.122",
+        "2020.acl-main.747",
+        "2020.emnlp-main.340",
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q28",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.00066699879244,
+      "retrieved": [
+        "2020.emnlp-main.122",
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q29",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 50.73400000401307,
+      "retrieved": [
+        "2020.emnlp-main.126",
+        "2023.emnlp-main.557",
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q29",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.289417003979906,
+      "retrieved": [
+        "2020.emnlp-main.126",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q29",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.20491700130515,
+      "retrieved": [
+        "2020.emnlp-main.126",
+        "2023.emnlp-main.557",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q29",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.410792000300717,
+      "retrieved": [
+        "2020.emnlp-main.126",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q30",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 50.16766699554864,
+      "retrieved": [
+        "2020.emnlp-main.148",
+        "2020.emnlp-main.243",
+        "2020.emnlp-main.126",
+        "2022.acl-long.37"
+      ]
+    },
+    {
+      "query_id": "Q30",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.37374999478925,
+      "retrieved": [
+        "2020.emnlp-main.148",
+        "2020.emnlp-main.191",
+        "2020.emnlp-main.225",
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q30",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 60.363875003531575,
+      "retrieved": [
+        "2020.emnlp-main.148",
+        "2020.emnlp-main.243",
+        "2020.emnlp-main.126",
+        "2020.emnlp-main.191"
+      ]
+    },
+    {
+      "query_id": "Q30",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.66604199394351,
+      "retrieved": [
+        "2020.emnlp-main.148",
+        "2020.emnlp-main.191",
+        "2020.emnlp-main.225",
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q31",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 52.7448330030893,
+      "retrieved": [
+        "2020.emnlp-main.168",
+        "2023.emnlp-main.557",
+        "2020.emnlp-main.126",
+        "2020.emnlp-main.108",
+        "2020.emnlp-main.317"
+      ]
+    },
+    {
+      "query_id": "Q31",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575,
+      "latency_ms": 23.81420799792977,
+      "retrieved": [
+        "2022.acl-long.37",
+        "2020.emnlp-main.168",
+        "2024.acl-long.172",
+        "2021.acl-long.340",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q31",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 60.47887499880744,
+      "retrieved": [
+        "2020.emnlp-main.168",
+        "2022.acl-long.37",
+        "2023.emnlp-main.557",
+        "2020.emnlp-main.126",
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q31",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575,
+      "latency_ms": 22.03541700146161,
+      "retrieved": [
+        "2022.acl-long.37",
+        "2020.emnlp-main.168",
+        "2024.acl-long.172",
+        "2021.acl-long.340",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q32",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 49.962416997004766,
+      "retrieved": [
+        "2020.emnlp-main.192",
+        "2020.emnlp-main.381",
+        "2020.emnlp-main.550",
+        "2020.emnlp-main.750",
+        "2020.emnlp-main.312"
+      ]
+    },
+    {
+      "query_id": "Q32",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.967875000380445,
+      "retrieved": [
+        "2020.emnlp-main.192",
+        "2020.emnlp-main.750",
+        "2024.acl-long.172",
+        "2020.emnlp-main.173"
+      ]
+    },
+    {
+      "query_id": "Q32",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.208333005197346,
+      "retrieved": [
+        "2020.emnlp-main.192",
+        "2020.emnlp-main.750",
+        "2020.emnlp-main.381",
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q32",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 24.302791003719904,
+      "retrieved": [
+        "2020.emnlp-main.192",
+        "2020.emnlp-main.750",
+        "2024.acl-long.172",
+        "2020.emnlp-main.173"
+      ]
+    },
+    {
+      "query_id": "Q33",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 50.49212500307476,
+      "retrieved": [
+        "2020.emnlp-main.203",
+        "2020.emnlp-main.398",
+        "2023.emnlp-main.557",
+        "2020.emnlp-main.81",
+        "2022.emnlp-main.42"
+      ]
+    },
+    {
+      "query_id": "Q33",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 24.169332995370496,
+      "retrieved": [
+        "2020.emnlp-main.203",
+        "2020.emnlp-main.398",
+        "2020.emnlp-main.211",
+        "2020.emnlp-main.260",
+        "2020.emnlp-main.108"
+      ]
+    },
+    {
+      "query_id": "Q33",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 63.557250003213994,
+      "retrieved": [
+        "2020.emnlp-main.203",
+        "2020.emnlp-main.398",
+        "2020.emnlp-main.211",
+        "2023.emnlp-main.557",
+        "2020.emnlp-main.81"
+      ]
+    },
+    {
+      "query_id": "Q33",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.291624995181337,
+      "retrieved": [
+        "2020.emnlp-main.203",
+        "2020.emnlp-main.398",
+        "2020.emnlp-main.211",
+        "2020.emnlp-main.260",
+        "2020.emnlp-main.108"
+      ]
+    },
+    {
+      "query_id": "Q34",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 49.821000000520144,
+      "retrieved": [
+        "2020.emnlp-main.245",
+        "2024.acl-long.172",
+        "2020.emnlp-main.173",
+        "2020.emnlp-main.465"
+      ]
+    },
+    {
+      "query_id": "Q34",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.18083400314208,
+      "retrieved": [
+        "2020.emnlp-main.245",
+        "2024.acl-long.172",
+        "2020.emnlp-main.191",
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q34",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.612083001818974,
+      "retrieved": [
+        "2020.emnlp-main.245",
+        "2024.acl-long.172",
+        "2023.acl-long.307",
+        "2020.emnlp-main.173",
+        "2020.emnlp-main.191"
+      ]
+    },
+    {
+      "query_id": "Q34",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.790625000197906,
+      "retrieved": [
+        "2020.emnlp-main.245",
+        "2024.acl-long.172",
+        "2020.emnlp-main.191",
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q35",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 52.46654200163903,
+      "retrieved": [
+        "2020.emnlp-main.340",
+        "2020.emnlp-main.550",
+        "2023.acl-long.368",
+        "2020.emnlp-main.479"
+      ]
+    },
+    {
+      "query_id": "Q35",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.889166997629218,
+      "retrieved": [
+        "2020.emnlp-main.340",
+        "2020.acl-main.747",
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q35",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 60.452792000432964,
+      "retrieved": [
+        "2020.emnlp-main.340",
+        "2020.emnlp-main.550",
+        "2020.acl-main.747",
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q35",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.578916999918874,
+      "retrieved": [
+        "2020.emnlp-main.340",
+        "2020.acl-main.747",
+        "2023.acl-long.368"
+      ]
+    },
+    {
+      "query_id": "Q36",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 49.44591700041201,
+      "retrieved": [
+        "2020.emnlp-main.343",
+        "2021.naacl-main.466",
+        "2020.emnlp-main.750",
+        "2020.emnlp-main.204"
+      ]
+    },
+    {
+      "query_id": "Q36",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.911166994366795,
+      "retrieved": [
+        "2020.emnlp-main.343",
+        "2020.emnlp-main.550",
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q36",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.90779199823737,
+      "retrieved": [
+        "2020.emnlp-main.343",
+        "2020.emnlp-main.550",
+        "2020.emnlp-main.204",
+        "2021.naacl-main.466",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q36",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.39183400181355,
+      "retrieved": [
+        "2020.emnlp-main.343",
+        "2020.emnlp-main.550",
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q37",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 50.654749997192994,
+      "retrieved": [
+        "2020.emnlp-main.398",
+        "2020.acl-main.747",
+        "2022.acl-long.37",
+        "2020.emnlp-main.473"
+      ]
+    },
+    {
+      "query_id": "Q37",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.806625002180226,
+      "retrieved": [
+        "2020.emnlp-main.398",
+        "2022.acl-long.37",
+        "2020.emnlp-main.260",
+        "2022.acl-long.229",
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q37",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 60.80891600140603,
+      "retrieved": [
+        "2020.emnlp-main.398",
+        "2020.acl-main.747",
+        "2020.emnlp-main.260",
+        "2022.acl-long.37"
+      ]
+    },
+    {
+      "query_id": "Q37",
+      "strategy": "auto",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 60.37912499596132,
+      "retrieved": [
+        "2020.emnlp-main.398",
+        "2020.acl-main.747",
+        "2020.emnlp-main.260",
+        "2022.acl-long.37"
+      ]
+    },
+    {
+      "query_id": "Q38",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 48.297749999619555,
+      "retrieved": [
+        "2020.emnlp-main.407",
+        "2020.emnlp-main.108",
+        "2021.acl-long.340",
+        "2020.emnlp-main.173"
+      ]
+    },
+    {
+      "query_id": "Q38",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.41333400545409,
+      "retrieved": [
+        "2020.emnlp-main.407",
+        "2020.emnlp-main.260",
+        "2020.emnlp-main.81",
+        "2020.emnlp-main.108",
+        "2020.emnlp-main.168"
+      ]
+    },
+    {
+      "query_id": "Q38",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 59.72529199789278,
+      "retrieved": [
+        "2020.emnlp-main.407",
+        "2020.emnlp-main.108",
+        "2020.emnlp-main.260",
+        "2021.acl-long.340"
+      ]
+    },
+    {
+      "query_id": "Q38",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.090791997674387,
+      "retrieved": [
+        "2020.emnlp-main.407",
+        "2020.emnlp-main.260",
+        "2020.emnlp-main.81",
+        "2020.emnlp-main.108",
+        "2020.emnlp-main.168"
+      ]
+    },
+    {
+      "query_id": "Q39",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 105.38054099743022,
+      "retrieved": [
+        "2020.emnlp-main.477",
+        "2020.acl-main.747",
+        "2020.emnlp-main.407"
+      ]
+    },
+    {
+      "query_id": "Q39",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 24.219791994255502,
+      "retrieved": [
+        "2020.emnlp-main.477",
+        "2022.emnlp-main.42",
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q39",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 60.39716699888231,
+      "retrieved": [
+        "2020.emnlp-main.477",
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q39",
+      "strategy": "auto",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.837958004151005,
+      "retrieved": [
+        "2020.emnlp-main.477",
+        "2022.emnlp-main.42",
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q40",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 50.334917003056034,
+      "retrieved": [
+        "2020.emnlp-main.550",
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q40",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575,
+      "latency_ms": 23.82312499685213,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q40",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575,
+      "latency_ms": 62.01941700419411,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q40",
+      "strategy": "auto",
+      "actual_strategy": "temporal_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 63.773041001695674,
+      "retrieved": [
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q41",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 53.76437499944586,
+      "retrieved": [
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q41",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.16791700286558,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q41",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 64.49279200023739,
+      "retrieved": [
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q41",
+      "strategy": "auto",
+      "actual_strategy": "temporal_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 64.88483300199732,
+      "retrieved": [
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q42",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 51.4129170041997,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q42",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.584125003253575,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q42",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 59.34049999632407,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q42",
+      "strategy": "auto",
+      "actual_strategy": "temporal_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 60.58558299992001,
+      "retrieved": [
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q43",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 52.97120800241828,
+      "retrieved": [
+        "2023.acl-long.307",
+        "2020.emnlp-main.550",
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q43",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.53858400217723,
+      "retrieved": [
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q43",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 62.578042001405265,
+      "retrieved": [
+        "2023.acl-long.307",
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q43",
+      "strategy": "auto",
+      "actual_strategy": "temporal_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 64.82166599744232,
+      "retrieved": [
+        "2023.acl-long.307"
+      ]
+    },
+    {
+      "query_id": "Q44",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 50.53374999988591,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q44",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 69.66466599988053,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q44",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 63.62320899643237,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q44",
+      "strategy": "auto",
+      "actual_strategy": "temporal_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 64.92145900119795,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q45",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 51.47279099765001,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q45",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 22.81799999764189,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q45",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 63.40966699644923,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q45",
+      "strategy": "auto",
+      "actual_strategy": "temporal_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 64.31195799814304,
+      "retrieved": [
+        "2024.acl-long.172"
+      ]
+    },
+    {
+      "query_id": "Q46",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 49.22929099848261,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q46",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.691082998993807,
+      "retrieved": [
+        "2020.emnlp-main.550",
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q46",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 61.024709000776056,
+      "retrieved": [
+        "2021.naacl-main.466",
+        "2020.emnlp-main.550"
+      ]
+    },
+    {
+      "query_id": "Q46",
+      "strategy": "auto",
+      "actual_strategy": "multi_step_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 245.52379100350663,
+      "retrieved": [
+        "2020.emnlp-main.550",
+        "2021.naacl-main.466"
+      ]
+    },
+    {
+      "query_id": "Q47",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.6131471927654584,
+      "latency_ms": 50.71424999914598,
+      "retrieved": [
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q47",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 23.169500003859866,
+      "retrieved": [
+        "2023.emnlp-main.557",
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q47",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 62.14679100230569,
+      "retrieved": [
+        "2023.emnlp-main.557",
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q47",
+      "strategy": "auto",
+      "actual_strategy": "multi_step_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 108.18562500207918,
+      "retrieved": [
+        "2023.emnlp-main.557",
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q48",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 52.21654199704062,
+      "retrieved": [
+        "2023.emnlp-main.557",
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q48",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.6131471927654584,
+      "latency_ms": 24.25737500016112,
+      "retrieved": [
+        "2020.emnlp-main.750"
+      ]
+    },
+    {
+      "query_id": "Q48",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 64.95508299849462,
+      "retrieved": [
+        "2020.emnlp-main.750",
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q48",
+      "strategy": "auto",
+      "actual_strategy": "multi_step_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 135.39250000030734,
+      "retrieved": [
+        "2020.emnlp-main.750",
+        "2023.emnlp-main.557"
+      ]
+    },
+    {
+      "query_id": "Q49",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 59.0135000020382,
+      "retrieved": [
+        "2020.emnlp-main.477",
+        "2020.emnlp-main.340",
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q49",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 29.907166994235013,
+      "retrieved": [
+        "2020.emnlp-main.340",
+        "2020.emnlp-main.477",
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q49",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 75.99549999576993,
+      "retrieved": [
+        "2020.emnlp-main.340",
+        "2020.emnlp-main.477",
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q49",
+      "strategy": "auto",
+      "actual_strategy": "multi_step_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 128.6124580001342,
+      "retrieved": [
+        "2020.emnlp-main.477",
+        "2020.emnlp-main.340",
+        "2020.acl-main.747"
+      ]
+    },
+    {
+      "query_id": "Q50",
+      "strategy": "bm25",
+      "actual_strategy": "bm25",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 59.9414579992299,
+      "retrieved": [
+        "2024.acl-long.172",
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q50",
+      "strategy": "semantic",
+      "actual_strategy": "semantic",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 27.565875003347173,
+      "retrieved": [
+        "2024.acl-long.172",
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q50",
+      "strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 70.15245799993863,
+      "retrieved": [
+        "2024.acl-long.172",
+        "2022.acl-long.229"
+      ]
+    },
+    {
+      "query_id": "Q50",
+      "strategy": "auto",
+      "actual_strategy": "multi_step_hybrid",
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 140.6138330057729,
+      "retrieved": [
+        "2022.acl-long.229",
+        "2024.acl-long.172"
+      ]
+    }
+  ],
+  "limitation": "Abstract-derived draft relevance labels; unjudged documents may also be relevant. Top five chunks deduplicated to document IDs."
+}

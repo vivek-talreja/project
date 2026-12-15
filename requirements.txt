@@ -1,0 +1,12 @@
+torch==2.15.0
+transformers==5.26.0
+sentence-transformers==6.3.0
+scikit-learn==1.9.1
+streamlit==1.68.0
+numpy
+scipy
+networkx
+pymupdf
+beautifulsoup4
+requests
+pandas

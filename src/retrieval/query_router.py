@@ -1,9 +1,15 @@
 import re
+from pathlib import Path
 
 
 class QueryRouter:
 
     def __init__(self):
+
+        self.model = None
+        if Path("artifacts/models/intent/head.pt").exists():
+            from src.models.intent_classifier import IntentClassifier
+            self.model = IntentClassifier()
 
         self.multi_hop_patterns = [
             r"\bcompare\b",
@@ -81,6 +87,14 @@ class QueryRouter:
     def route(self, query):
 
         intent = self.classify(query)
+        rule_intent = intent
+        prediction = None
+        confidence = None
+        if self.model is not None:
+            prediction, confidence = self.model.predict(query)
+            # Preserve explicit constraints and supported decomposition rules.
+            if intent not in {"temporal", "multi_hop", "relationship", "exact_keyword"} and confidence >= 0.30:
+                intent = prediction
 
         strategy_mapping = {
             "exact_keyword": "bm25",
@@ -94,5 +108,8 @@ class QueryRouter:
         return {
             "query": query,
             "intent": intent,
+            "rule_intent": rule_intent,
+            "model_intent": prediction,
+            "model_confidence": confidence,
             "strategy": strategy_mapping[intent]
         }

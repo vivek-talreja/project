@@ -1,0 +1,133 @@
+{
+  "tfidf_logistic": {
+    "accuracy": 0.9888888888888889,
+    "macro_f1": 0.9888803088803089,
+    "report": {
+      "exact_keyword": {
+        "precision": 1.0,
+        "recall": 0.9444444444444444,
+        "f1-score": 0.9714285714285714,
+        "support": 18.0
+      },
+      "semantic": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 18.0
+      },
+      "temporal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 18.0
+      },
+      "relationship": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 18.0
+      },
+      "multi_hop": {
+        "precision": 0.9473684210526315,
+        "recall": 1.0,
+        "f1-score": 0.972972972972973,
+        "support": 18.0
+      },
+      "accuracy": 0.9888888888888889,
+      "macro avg": {
+        "precision": 0.9894736842105264,
+        "recall": 0.9888888888888889,
+        "f1-score": 0.9888803088803089,
+        "support": 90.0
+      },
+      "weighted avg": {
+        "precision": 0.9894736842105263,
+        "recall": 0.9888888888888889,
+        "f1-score": 0.9888803088803089,
+        "support": 90.0
+      }
+    }
+  },
+  "finetuned_minilm": {
+    "accuracy": 0.9888888888888889,
+    "macro_f1": 0.9888803088803089,
+    "report": {
+      "exact_keyword": {
+        "precision": 1.0,
+        "recall": 0.9444444444444444,
+        "f1-score": 0.9714285714285714,
+        "support": 18.0
+      },
+      "semantic": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 18.0
+      },
+      "temporal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 18.0
+      },
+      "relationship": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 18.0
+      },
+      "multi_hop": {
+        "precision": 0.9473684210526315,
+        "recall": 1.0,
+        "f1-score": 0.972972972972973,
+        "support": 18.0
+      },
+      "accuracy": 0.9888888888888889,
+      "macro avg": {
+        "precision": 0.9894736842105264,
+        "recall": 0.9888888888888889,
+        "f1-score": 0.9888803088803089,
+        "support": 90.0
+      },
+      "weighted avg": {
+        "precision": 0.9894736842105263,
+        "recall": 0.9888888888888889,
+        "f1-score": 0.9888803088803089,
+        "support": 90.0
+      }
+    }
+  },
+  "design": {
+    "train_count": 270,
+    "test_count": 90,
+    "train_topics": [
+      "fine-tuning",
+      "GPT",
+      "document ranking",
+      "attention",
+      "RAG",
+      "FAISS",
+      "ROUGE",
+      "BM25",
+      "dense retrieval",
+      "entity recognition",
+      "GLUE",
+      "question answering",
+      "language models",
+      "NLI",
+      "T5",
+      "BLEU",
+      "factuality",
+      "hallucination"
+    ],
+    "test_topics": [
+      "Transformers",
+      "SQuAD",
+      "BERT",
+      "MiniLM",
+      "RoBERTa",
+      "semantic search"
+    ],
+    "limitation": "Synthetic templates shared across splits; held-out topics, not independent natural queries."
+  }
+}

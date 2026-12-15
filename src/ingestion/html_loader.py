@@ -24,7 +24,8 @@ def load_html(
         element.decompose()
 
     # Extract clean text
-    full_text = soup.get_text(
+    abstract = soup.select_one(".acl-abstract")
+    full_text = (abstract or soup).get_text(
         separator="\n",
         strip=True
     )
@@ -32,7 +33,7 @@ def load_html(
     return Document(
         doc_id=doc_id,
         title=title,
-        text=full_text,
+        text=f"{title}\n\n{full_text}" if abstract else full_text,
         source="ACL Anthology",
         source_url=source_url,
         year=year,

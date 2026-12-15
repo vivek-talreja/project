@@ -121,3 +121,62 @@ for strategy in ["bm25", "semantic", "hybrid"]:
             f"{result['chunk_id']} | "
             f"Score: {result['score']:.6f}"
         )
+        
+print("\n" + "=" * 70)
+print("MULTI-STEP RETRIEVAL TEST")
+
+queries = [
+    "Compare BERT and GPT in terms of architecture",
+    "Compare BM25 and dense retrieval in terms of performance",
+    "Compare RAG and fine-tuning"
+]
+
+for query in queries:
+
+    response = engine.search(
+        query,
+        top_k=5
+    )
+
+    print("\nQuery:", query)
+
+    print(
+        "Selected strategy:",
+        response["selected_strategy"]
+    )
+
+    print(
+        "Actual strategy:",
+        response["actual_strategy"]
+    )
+
+    trace = response["reasoning_trace"]
+
+    if trace is None:
+        print("No reasoning trace available.")
+        continue
+
+    print("Subqueries:", trace["subqueries"])
+
+    print(
+        "Unique documents:",
+        trace["unique_documents"]
+    )
+
+    print("\nIntermediate retrieval steps:")
+
+    for step in trace["steps"]:
+
+        print(step)
+
+    print("\nCombined evidence:")
+
+    for result in response["results"]:
+
+        print(
+            result["chunk_id"],
+            "|",
+            result["matched_subqueries"],
+            "|",
+            round(result["score"], 6)
+        )

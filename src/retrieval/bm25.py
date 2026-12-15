@@ -60,6 +60,15 @@ class BM25:
         print("Unique terms:", len(self.doc_frequencies))
         print("Average chunk length:", round(self.avg_doc_length, 2))
 
+    def add(self, documents):
+        for document in documents:
+            tokens = self.tokenize(document["text"])
+            self.doc_lengths.append(len(tokens))
+            self.doc_frequencies.update(set(tokens))
+        self.documents = self.documents + list(documents)
+        self.total_documents = len(self.documents)
+        self.avg_doc_length = sum(self.doc_lengths) / max(1, self.total_documents)
+
     def idf(self, term):
         """
         Calculate inverse document frequency.
